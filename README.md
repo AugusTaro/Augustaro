@@ -13,26 +13,6 @@
 
 ---
 
-## Tech Stack
-
-[![My Skills](https://skillicons.dev/icons?i=ts,go,react,nextjs,nodejs,aws,docker,git)](https://skillicons.dev)
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AugusTaro&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AugusTaro&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=AugusTaro&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
 </div>
 
 ![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
